@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | Balaji S| **Reg. No.:** | 212225220015 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 17-11-2026 | **Batch / Section:** | 26OD2248 |
 
 ---
 
@@ -47,7 +47,7 @@ To control the status of the given lamp by using two-way switches.
 
 ### Circuit diagram
 
-*[ Insert the direct connection circuit diagram here ]*
+<img width="1280" height="708" alt="image" src="https://github.com/user-attachments/assets/e934b094-1ecb-4286-981a-52f90f9d0833" />
 
 **Figure 1:** Staircase wiring – direct connection
 
@@ -57,16 +57,16 @@ To control the status of the given lamp by using two-way switches.
 
 | S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
 |:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+| 1 | ON|ON |ON |
+| 2 | ON|OFF |OFF |
+| 3 | OFF|ON |OFF |
+| 4 | OFF|OFF |ON |
 
 ## B. CROSS CONNECTION
 
 ### Circuit diagram
 
-*[ Insert the cross connection circuit diagram here ]*
+<img width="1280" height="959" alt="image" src="https://github.com/user-attachments/assets/4ad0f544-4b52-4778-9288-e9b74b635479" />
 
 **Figure 2:** Staircase wiring – cross connection
 
@@ -76,10 +76,10 @@ To control the status of the given lamp by using two-way switches.
 
 | S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
 |:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+| 1 | ON | ON | OFF |
+| 2 | ON | OFF| ON|
+| 3 | OFF| ON | ON|
+| 4 | OFF| OFF |OFF |
 
 ## SIMULATION USING PROTEUS
 
@@ -87,13 +87,14 @@ Build both the direct and cross connection circuits in Proteus using an AC sourc
 
 ### A. Direct connection – simulation
 
-*[ Paste the Proteus direct connection simulation screenshot here ]*
+<img width="939" height="501" alt="image" src="https://github.com/user-attachments/assets/310dd68e-2ec3-4656-a197-ca499dbcdf66" />
+
 
 **Figure 3:** Proteus simulation – direct connection
 
 ### B. Cross connection – simulation
 
-*[ Paste the Proteus cross connection simulation screenshot here ]*
+<img width="987" height="551" alt="image" src="https://github.com/user-attachments/assets/a54f43ac-a5d0-493e-8671-be7c86573b12" />
 
 **Figure 4:** Proteus simulation – cross connection
 
